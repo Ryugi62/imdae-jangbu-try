@@ -30,5 +30,9 @@ class T(unittest.TestCase):
     def test_base_url_matches_repo(self):
         self.assertEqual(build.BASE, "https://ryugi62.github.io/imdae-jangbu-try")
 
+    def test_all_dm_region_entries_exist(self):
+        for c in ["gn","bs","dg","gb","cn","jn","sj"]:
+            self.assertTrue(os.path.exists(os.path.join(self.out, c, "index.html")))
+
 if __name__ == "__main__":
     unittest.main()

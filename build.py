@@ -87,7 +87,7 @@ def page(code, label):
 <section>
 <h2>연락처</h2>
 <p>루미아 · 대표 김태걸<br>메일 <a href="mailto:{CONTACT}">{CONTACT}</a></p>
-<p class="fine">이 페이지는 이름, 연락처 입력창과 쿠키가 없어요. 우편은 경상남도 공개 공공데이터(건설기계대여업체 현황)의 주소로 보냈어요. 우편을 더 받고 싶지 않으시면 위 메일로 알려 주세요.</p>
+<p class="fine">이 페이지는 이름, 연락처 입력창과 쿠키가 없어요. 우편은 공공데이터포털에 공개된 건설기계 사업자 현황(대여업)의 주소로 보냈어요. 우편을 더 받고 싶지 않으시면 위 메일로 알려 주세요.</p>
 </section>
 </main>
 <div class="cta"><a class="btn" id="try2" href="{m}">무료로 써 보기</a></div>
