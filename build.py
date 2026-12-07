@@ -47,12 +47,12 @@ def page(code, label):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>임대장부 — 무료로 써 보기</title>
-<meta name="description" content="가설재·장비 임대 장부. 구글시트, 월 이용료 0원. 무료로 써 보실 수 있어요.">
+<meta name="description" content="장비·가설재 임대 장부. 구글시트, 월 이용료 0원. 무료로 써 보실 수 있어요.">
 <style>{CSS}</style></head><body data-entry="{code}">
 <main>
 <section>
-<h1>나간 자재, 돌아온 자재.<br>한 장부에서 바로 보여요</h1>
-<p class="lead">쓰시던 엑셀처럼 한 줄씩 적으면 거래명세서와 안 돌아온 물건 표가 만들어져요. 구글시트라서 월 이용료는 0원이에요.</p>
+<h1>어느 장비가 어느 현장에,<br>며칠 나갔는지 한 장부에서</h1>
+<p class="lead">쓰시던 엑셀처럼 한 줄씩 적으면 거래명세서와 안 돌아온 장비 표가 만들어져요. 구글시트라서 월 이용료는 0원이에요.</p>
 <a class="btn" id="try" href="{m}">무료로 써 보기</a>
 <p class="fine" style="margin-top:12px">누르면 메일 앱이 열려요. 보내 주시면 장부 사본 링크를 답장해 드려요.</p>
 </section>
@@ -67,15 +67,15 @@ def page(code, label):
 </section>
 <section>
 <h2>한 줄 적으면</h2>
-<p>출고, 회수, 손망실을 하루에 한 줄씩 적어요. 맨 오른쪽 칸에 남은 수량과 상태가 저절로 채워져요.</p>
+<p>장비가 나간 날, 돌아온 날, 잃어버린 일을 한 줄씩 적어요. 맨 오른쪽 칸에 남은 수량과 상태가 저절로 채워져요.</p>
 <figure><div class="shot fit" role="img" aria-label="장부의 출고회수 시트 화면. 날짜, 구분, 품목, 수량, 남은 수량, 상태 칸"><img src="../assets/ledger-out.png" alt="출고회수 시트에 한 줄씩 적은 화면. 맨 오른쪽에 남은 수량과 OK 상태가 채워져 있어요" width="750" height="395"></div>
-<figcaption>실제 장부 화면(연습용 데모 데이터). 현장·비고 칸은 줄였어요</figcaption></figure>
+<figcaption>예시 화면(가설재 임대 데모 데이터). 장비는 품목 칸에 장비 이름을 적으면 돼요</figcaption></figure>
 </section>
 <section>
 <h2>거래명세서는 이렇게 나와요</h2>
-<p>거래처와 기간만 고르면 현장별, 품목별로 일수와 금액이 계산돼요.</p>
+<p>거래처와 기간만 고르면 현장별, 장비별로 나간 일수와 금액이 계산돼요.</p>
 <figure><div class="shot" tabindex="0" role="img" aria-label="장부의 거래명세서 시트 화면"><img src="../assets/ledger-statement.png" alt="거래명세서 시트. 현장명, 품목명, 수량, 시작일, 종료일, 일수, 일대, 기본료가 줄마다 계산돼 있어요" width="1690" height="445"></div>
-<figcaption>실제 장부 화면(연습용 데모 데이터). 옆으로 밀어 볼 수 있어요</figcaption></figure>
+<figcaption>예시 화면(가설재 임대 데모 데이터). 옆으로 밀어 볼 수 있어요</figcaption></figure>
 </section>
 <section>
 <h2>직접 옮기기 어려우면</h2>

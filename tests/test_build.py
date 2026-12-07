@@ -34,5 +34,10 @@ class T(unittest.TestCase):
         for c in ["gn","bs","dg","gb","cn","jn","sj"]:
             self.assertTrue(os.path.exists(os.path.join(self.out, c, "index.html")))
 
+    def test_landing_speaks_to_equipment(self):
+        self.assertIn("어느 장비가 어느 현장에", self.gn)
+        self.assertIn("예시 화면(가설재 임대 데모 데이터)", self.gn)
+        self.assertNotIn("나간 자재", self.gn)
+
 if __name__ == "__main__":
     unittest.main()
