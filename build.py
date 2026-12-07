@@ -4,7 +4,7 @@ import json, os, shutil, urllib.parse as up
 HERE = os.path.dirname(os.path.abspath(__file__))
 CONTACT = "contact@oaksoo.com"
 KMONG = "https://kmong.com/gig/827995"
-BASE = "https://ryugi62.github.io/imdae-jangbu"
+BASE = "https://ryugi62.github.io/imdae-jangbu-try"
 
 def mailto(code):
     subj = f"[임대장부 체험 {code}] 무료로 써 보겠습니다"

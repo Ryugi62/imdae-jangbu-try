@@ -27,5 +27,8 @@ class T(unittest.TestCase):
         for src in re.findall(r'src="\.\./(assets/[^"]+)"', self.gn):
             self.assertTrue(os.path.exists(os.path.join(self.out, src)))
 
+    def test_base_url_matches_repo(self):
+        self.assertEqual(build.BASE, "https://ryugi62.github.io/imdae-jangbu-try")
+
 if __name__ == "__main__":
     unittest.main()
