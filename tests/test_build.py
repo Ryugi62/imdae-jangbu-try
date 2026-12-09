@@ -54,6 +54,11 @@ class T(unittest.TestCase):
         for c in ["gn","bs","dg","gb","cn","jn","sj"]:
             self.assertTrue(os.path.exists(os.path.join(self.out, c, "index.html")))
 
+    def test_common_dm_entry_kr_exists(self):  # 12/9 3,000통 확대분(지역 코드 없는 새 주소) 공통판
+        page = open(os.path.join(self.out, "kr", "index.html"), encoding="utf-8").read()
+        self.assertIn("[임대장부 문의 kr]", up.unquote(page))
+        self.assertTrue(os.path.exists(os.path.join(self.out, "kr", "ex", "index.html")))
+
     def test_landing_speaks_to_equipment(self):
         self.assertIn("어느 장비가 어느 현장에", self.gn)
         self.assertIn("예시 화면(가설재 임대 데모 데이터)", self.gn)
